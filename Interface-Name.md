@@ -14,4 +14,4 @@ the name
 
 #### Defined in
 
-[types.ts:110](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L110)
+[types.ts:110](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L110)

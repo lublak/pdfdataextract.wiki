@@ -32,7 +32,7 @@ the outline which includes a page number
 
 #### Defined in
 
-[types.ts:264](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L264)
+[types.ts:264](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L264)
 
 ## Properties
 

@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[pdfdataextractor.ts:5](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L5)
+[pdfdataextractor.ts:5](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L5)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[pdfdata.ts:4](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdata.ts#L4)
+[pdfdata.ts:4](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdata.ts#L4)
 
 ___
 
@@ -84,4 +84,4 @@ ___
 
 #### Defined in
 
-[pdfdata.ts:49](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdata.ts#L49)
+[pdfdata.ts:49](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdata.ts#L49)

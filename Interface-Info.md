@@ -34,7 +34,7 @@ the author
 
 #### Defined in
 
-[types.ts:127](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L127)
+[types.ts:127](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L127)
 
 ___
 
@@ -48,7 +48,7 @@ the creation date
 
 #### Defined in
 
-[types.ts:162](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L162)
+[types.ts:162](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L162)
 
 ___
 
@@ -62,7 +62,7 @@ the creator
 
 #### Defined in
 
-[types.ts:148](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L148)
+[types.ts:148](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L148)
 
 ___
 
@@ -76,7 +76,7 @@ if acro form is present
 
 #### Defined in
 
-[types.ts:197](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L197)
+[types.ts:197](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L197)
 
 ___
 
@@ -90,7 +90,7 @@ if collection is present
 
 #### Defined in
 
-[types.ts:211](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L211)
+[types.ts:211](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L211)
 
 ___
 
@@ -104,7 +104,7 @@ if it is linearized
 
 #### Defined in
 
-[types.ts:190](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L190)
+[types.ts:190](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L190)
 
 ___
 
@@ -118,7 +118,7 @@ if signatures are present
 
 #### Defined in
 
-[types.ts:218](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L218)
+[types.ts:218](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L218)
 
 ___
 
@@ -132,7 +132,7 @@ if xfa form is present
 
 #### Defined in
 
-[types.ts:204](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L204)
+[types.ts:204](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L204)
 
 ___
 
@@ -146,7 +146,7 @@ the keywords
 
 #### Defined in
 
-[types.ts:141](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L141)
+[types.ts:141](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L141)
 
 ___
 
@@ -160,7 +160,7 @@ the modification date
 
 #### Defined in
 
-[types.ts:169](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L169)
+[types.ts:169](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L169)
 
 ___
 
@@ -174,7 +174,7 @@ the format version
 
 #### Defined in
 
-[types.ts:183](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L183)
+[types.ts:183](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L183)
 
 ___
 
@@ -188,7 +188,7 @@ the producer
 
 #### Defined in
 
-[types.ts:155](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L155)
+[types.ts:155](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L155)
 
 ___
 
@@ -202,7 +202,7 @@ the subject
 
 #### Defined in
 
-[types.ts:134](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L134)
+[types.ts:134](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L134)
 
 ___
 
@@ -216,7 +216,7 @@ the title
 
 #### Defined in
 
-[types.ts:120](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L120)
+[types.ts:120](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L120)
 
 ___
 
@@ -230,4 +230,4 @@ the trapped
 
 #### Defined in
 
-[types.ts:176](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L176)
+[types.ts:176](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L176)

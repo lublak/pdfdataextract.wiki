@@ -29,7 +29,7 @@ the data
 
 #### Defined in
 
-[types.ts:89](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L89)
+[types.ts:89](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L89)
 
 ___
 
@@ -47,7 +47,7 @@ all data
 
 #### Defined in
 
-[types.ts:95](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L95)
+[types.ts:95](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L95)
 
 ___
 
@@ -65,7 +65,7 @@ the raw metadata
 
 #### Defined in
 
-[types.ts:83](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L83)
+[types.ts:83](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L83)
 
 ___
 
@@ -89,4 +89,4 @@ if available then true is returned
 
 #### Defined in
 
-[types.ts:101](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L101)
+[types.ts:101](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L101)

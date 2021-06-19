@@ -2,14 +2,6 @@ the extractor for the data of the pdf
 
 ## Table of contents
 
-### Constructors
-
-- [constructor](../wiki/Class-PdfDataExtractor#constructor)
-
-### Properties
-
-- [pdf\_document](../wiki/Class-PdfDataExtractor#pdf_document)
-
 ### Accessors
 
 - [fingerprint](../wiki/Class-PdfDataExtractor#fingerprint)
@@ -23,32 +15,6 @@ the extractor for the data of the pdf
 - [getPermissions](../wiki/Class-PdfDataExtractor#getpermissions)
 - [getText](../wiki/Class-PdfDataExtractor#gettext)
 - [get](../wiki/Class-PdfDataExtractor#get)
-
-## Constructors
-
-### constructor
-
-• `Private` **new PdfDataExtractor**(`pdf_document`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `pdf_document` | `PDFDocumentProxy` |
-
-#### Defined in
-
-[pdfdataextractor.ts:137](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L137)
-
-## Properties
-
-### pdf\_document
-
-• `Private` `Readonly` **pdf\_document**: `PDFDocumentProxy`
-
-#### Defined in
-
-[pdfdataextractor.ts:137](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L137)
 
 ## Accessors
 
@@ -66,7 +32,7 @@ the fingerprint
 
 #### Defined in
 
-[pdfdataextractor.ts:166](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L166)
+[pdfdataextractor.ts:166](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L166)
 
 ___
 
@@ -84,7 +50,7 @@ the number of pages
 
 #### Defined in
 
-[pdfdataextractor.ts:175](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L175)
+[pdfdataextractor.ts:175](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L175)
 
 ## Methods
 
@@ -102,7 +68,7 @@ a promise that is resolved when destruction is completed
 
 #### Defined in
 
-[pdfdataextractor.ts:268](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L268)
+[pdfdataextractor.ts:268](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L268)
 
 ___
 
@@ -120,7 +86,7 @@ get the metadata
 
 #### Defined in
 
-[pdfdataextractor.ts:259](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L259)
+[pdfdataextractor.ts:259](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L259)
 
 ___
 
@@ -138,7 +104,7 @@ a promise that is resolved with a {Outline[]} array with information from the tr
 
 #### Defined in
 
-[pdfdataextractor.ts:248](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L248)
+[pdfdataextractor.ts:248](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L248)
 
 ___
 
@@ -156,7 +122,7 @@ a promise that is resolved with a {Permissions | null} object that contains the 
 
 #### Defined in
 
-[pdfdataextractor.ts:184](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L184)
+[pdfdataextractor.ts:184](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L184)
 
 ___
 
@@ -181,7 +147,7 @@ a promise that is resolved with a {string[]} array with the extracted text per p
 
 #### Defined in
 
-[pdfdataextractor.ts:207](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L207)
+[pdfdataextractor.ts:207](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L207)
 
 ___
 
@@ -206,4 +172,4 @@ a promise that is resolved with a {PdfDataExtractor} object to pull the extracte
 
 #### Defined in
 
-[pdfdataextractor.ts:150](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/pdfdataextractor.ts#L150)
+[pdfdataextractor.ts:150](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/pdfdataextractor.ts#L150)

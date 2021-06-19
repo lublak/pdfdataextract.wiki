@@ -23,7 +23,7 @@ allow to assemble
 
 #### Defined in
 
-[types.ts:25](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L25)
+[types.ts:25](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L25)
 
 ___
 
@@ -37,7 +37,7 @@ allow to copy the content
 
 #### Defined in
 
-[types.ts:32](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L32)
+[types.ts:32](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L32)
 
 ___
 
@@ -51,7 +51,7 @@ allow to copy the content for accessibility
 
 #### Defined in
 
-[types.ts:74](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L74)
+[types.ts:74](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L74)
 
 ___
 
@@ -65,7 +65,7 @@ allow to fill interactive forms
 
 #### Defined in
 
-[types.ts:39](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L39)
+[types.ts:39](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L39)
 
 ___
 
@@ -79,7 +79,7 @@ allow to modify annotations
 
 #### Defined in
 
-[types.ts:46](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L46)
+[types.ts:46](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L46)
 
 ___
 
@@ -93,7 +93,7 @@ allow to modify contents
 
 #### Defined in
 
-[types.ts:53](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L53)
+[types.ts:53](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L53)
 
 ___
 
@@ -107,7 +107,7 @@ allow to print
 
 #### Defined in
 
-[types.ts:60](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L60)
+[types.ts:60](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L60)
 
 ___
 
@@ -121,4 +121,4 @@ allow to print in highquality
 
 #### Defined in
 
-[types.ts:67](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L67)
+[types.ts:67](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L67)
