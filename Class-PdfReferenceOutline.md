@@ -1,25 +1,21 @@
-[pdfdataextract](../README.md) / [Exports](../modules.md) / PdfReferenceOutline
-
-# Class: PdfReferenceOutline
-
 the outline which includes a reference to another pdf
 
 ## Implements
 
-- [Outline](../interfaces/outline.md)
+- [Outline](../wiki/Interface-Outline)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](pdfreferenceoutline.md#constructor)
+- [constructor](../wiki/Class-PdfReferenceOutline#constructor)
 
 ### Properties
 
-- [childs](pdfreferenceoutline.md#childs)
-- [page](pdfreferenceoutline.md#page)
-- [title](pdfreferenceoutline.md#title)
-- [url](pdfreferenceoutline.md#url)
+- [childs](../wiki/Class-PdfReferenceOutline#childs)
+- [page](../wiki/Class-PdfReferenceOutline#page)
+- [title](../wiki/Class-PdfReferenceOutline#title)
+- [url](../wiki/Class-PdfReferenceOutline#url)
 
 ## Constructors
 
@@ -34,23 +30,23 @@ the outline which includes a reference to another pdf
 | `title` | `string` | the title |
 | `url` | `string` | the url to which the outline points |
 | `page?` | `number` | the remote page number to which the outline points |
-| `childs?` | readonly [Outline](../interfaces/outline.md)[] | - |
+| `childs?` | readonly [Outline](../wiki/Interface-Outline)[] | - |
 
 #### Defined in
 
-[types.ts:280](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L280)
+[types.ts:280](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L280)
 
 ## Properties
 
 ### childs
 
-• `Optional` `Readonly` **childs**: readonly [Outline](../interfaces/outline.md)[]
+• `Optional` `Readonly` **childs**: readonly [Outline](../wiki/Interface-Outline)[]
 
 the childrens
 
 #### Implementation of
 
-[Outline](../interfaces/outline.md).[childs](../interfaces/outline.md#childs)
+[Outline](../wiki/Interface-Outline).[childs](../wiki/Interface-Outline#childs)
 
 ___
 
@@ -68,7 +64,7 @@ the title
 
 #### Implementation of
 
-[Outline](../interfaces/outline.md).[title](../interfaces/outline.md#title)
+[Outline](../wiki/Interface-Outline).[title](../wiki/Interface-Outline#title)
 
 ___
 

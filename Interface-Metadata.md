@@ -1,15 +1,11 @@
-[pdfdataextract](../README.md) / [Exports](../modules.md) / Metadata
-
-# Interface: Metadata
-
 ## Table of contents
 
 ### Methods
 
-- [get](metadata.md#get)
-- [getAll](metadata.md#getall)
-- [getRaw](metadata.md#getraw)
-- [has](metadata.md#has)
+- [get](../wiki/Interface-Metadata#get)
+- [getAll](../wiki/Interface-Metadata#getall)
+- [getRaw](../wiki/Interface-Metadata#getraw)
+- [has](../wiki/Interface-Metadata#has)
 
 ## Methods
 
@@ -33,7 +29,7 @@ the data
 
 #### Defined in
 
-[types.ts:89](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L89)
+[types.ts:89](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L89)
 
 ___
 
@@ -51,7 +47,7 @@ all data
 
 #### Defined in
 
-[types.ts:95](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L95)
+[types.ts:95](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L95)
 
 ___
 
@@ -69,7 +65,7 @@ the raw metadata
 
 #### Defined in
 
-[types.ts:83](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L83)
+[types.ts:83](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L83)
 
 ___
 
@@ -93,4 +89,4 @@ if available then true is returned
 
 #### Defined in
 
-[types.ts:101](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L101)
+[types.ts:101](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L101)

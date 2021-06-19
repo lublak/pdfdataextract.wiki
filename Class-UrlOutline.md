@@ -1,25 +1,21 @@
-[pdfdataextract](../README.md) / [Exports](../modules.md) / UrlOutline
-
-# Class: UrlOutline
-
 the outline which includes a url
 
 ## Implements
 
-- [Outline](../interfaces/outline.md)
+- [Outline](../wiki/Interface-Outline)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](urloutline.md#constructor)
+- [constructor](../wiki/Class-UrlOutline#constructor)
 
 ### Properties
 
-- [absolute](urloutline.md#absolute)
-- [childs](urloutline.md#childs)
-- [title](urloutline.md#title)
-- [url](urloutline.md#url)
+- [absolute](../wiki/Class-UrlOutline#absolute)
+- [childs](../wiki/Class-UrlOutline#childs)
+- [title](../wiki/Class-UrlOutline#title)
+- [url](../wiki/Class-UrlOutline#url)
 
 ## Constructors
 
@@ -34,11 +30,11 @@ the outline which includes a url
 | `title` | `string` | the title |
 | `url` | `string` | the url to which the outline points |
 | `absolute` | `boolean` | if the url is absolute |
-| `childs?` | readonly [Outline](../interfaces/outline.md)[] | - |
+| `childs?` | readonly [Outline](../wiki/Interface-Outline)[] | - |
 
 #### Defined in
 
-[types.ts:245](https://github.com/lublak/pdfdataextract/blob/cd6df39/src/types.ts#L245)
+[types.ts:245](https://github.com/lublak/pdfdataextract/blob/72c8d8c/src/types.ts#L245)
 
 ## Properties
 
@@ -50,13 +46,13 @@ ___
 
 ### childs
 
-• `Optional` `Readonly` **childs**: readonly [Outline](../interfaces/outline.md)[]
+• `Optional` `Readonly` **childs**: readonly [Outline](../wiki/Interface-Outline)[]
 
 the childrens
 
 #### Implementation of
 
-[Outline](../interfaces/outline.md).[childs](../interfaces/outline.md#childs)
+[Outline](../wiki/Interface-Outline).[childs](../wiki/Interface-Outline#childs)
 
 ___
 
@@ -68,7 +64,7 @@ the title
 
 #### Implementation of
 
-[Outline](../interfaces/outline.md).[title](../interfaces/outline.md#title)
+[Outline](../wiki/Interface-Outline).[title](../wiki/Interface-Outline#title)
 
 ___
 
