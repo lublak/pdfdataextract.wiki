@@ -34,7 +34,7 @@ the outline which includes a url
 
 #### Defined in
 
-[types.ts:245](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L245)
+[types.ts:245](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L245)
 
 ## Properties
 

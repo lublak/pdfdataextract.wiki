@@ -28,7 +28,7 @@ the fingerprint
 
 #### Defined in
 
-[pdfdata.ts:117](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L117)
+[pdfdata.ts:117](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L117)
 
 ___
 
@@ -42,7 +42,7 @@ the informations/description
 
 #### Defined in
 
-[pdfdata.ts:131](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L131)
+[pdfdata.ts:131](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L131)
 
 ___
 
@@ -56,7 +56,7 @@ the metadata
 
 #### Defined in
 
-[pdfdata.ts:138](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L138)
+[pdfdata.ts:138](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L138)
 
 ___
 
@@ -70,7 +70,7 @@ the outline/bookmarks
 
 #### Defined in
 
-[pdfdata.ts:124](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L124)
+[pdfdata.ts:124](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L124)
 
 ___
 
@@ -84,7 +84,7 @@ the number of pages
 
 #### Defined in
 
-[pdfdata.ts:103](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L103)
+[pdfdata.ts:103](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L103)
 
 ___
 
@@ -98,7 +98,7 @@ the permission flags
 
 #### Defined in
 
-[pdfdata.ts:145](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L145)
+[pdfdata.ts:145](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L145)
 
 ___
 
@@ -112,7 +112,7 @@ extracted text per page
 
 #### Defined in
 
-[pdfdata.ts:110](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L110)
+[pdfdata.ts:110](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L110)
 
 ## Methods
 
@@ -137,4 +137,4 @@ a promise that is resolved with a {PdfData} object with the extracted data
 
 #### Defined in
 
-[pdfdata.ts:164](https://github.com/lublak/pdfdataextract/blob/24299d7/src/pdfdata.ts#L164)
+[pdfdata.ts:164](https://github.com/lublak/pdfdataextract/blob/baa98da/src/pdfdata.ts#L164)

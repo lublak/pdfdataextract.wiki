@@ -16,7 +16,7 @@ logs all errors
 
 #### Defined in
 
-[types.ts:7](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L7)
+[types.ts:7](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L7)
 
 ___
 
@@ -28,7 +28,7 @@ logs all infos
 
 #### Defined in
 
-[types.ts:11](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L11)
+[types.ts:11](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L11)
 
 ___
 
@@ -40,4 +40,4 @@ logs all warnings
 
 #### Defined in
 
-[types.ts:15](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L15)
+[types.ts:15](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L15)

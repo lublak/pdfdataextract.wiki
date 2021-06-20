@@ -25,7 +25,7 @@ the childrens
 
 #### Defined in
 
-[types.ts:239](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L239)
+[types.ts:239](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L239)
 
 ___
 
@@ -39,4 +39,4 @@ the title
 
 #### Defined in
 
-[types.ts:232](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L232)
+[types.ts:232](https://github.com/lublak/pdfdataextract/blob/baa98da/src/types.ts#L232)
