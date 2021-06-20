@@ -34,7 +34,7 @@ the outline which includes a reference to another pdf
 
 #### Defined in
 
-[types.ts:280](https://github.com/lublak/pdfdataextract/blob/d6276fa/src/types.ts#L280)
+[types.ts:280](https://github.com/lublak/pdfdataextract/blob/24299d7/src/types.ts#L280)
 
 ## Properties
 
